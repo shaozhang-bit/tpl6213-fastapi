@@ -1,0 +1,14 @@
+title: "Python Web · FastAPI (MCP) – TPL6213 Group [NO.]"
+description: "Research report: Python, FastAPI and the Model Context Protocol"
+theme: minima
+header_pages:
+  - background.md
+  - elements.md
+  - names-bindings.md
+  - expressions.md
+  - control.md
+  - subprograms.md
+  - sample-app.md
+  - training.md
+  - references.md
+  - declaration.md
